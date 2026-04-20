@@ -1,9 +1,13 @@
 import { NavLink } from "react-router-dom";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <h2>My Personal Website</h2>
+      <div>
+        <h2>My Personal Website</h2>
+        <ThemeToggle />
+      </div>
 
       <div className="nav-links">
         <NavLink to="/" className={({ isActive }) => (isActive ? "active" : "")}>

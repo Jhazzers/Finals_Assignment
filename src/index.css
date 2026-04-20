@@ -65,3 +65,64 @@ body {
 .card ul {
   padding-left: 20px;
 }
+
+.theme-toggle {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.theme-toggle button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.theme-light {
+  background: #f4f4f4;
+  color: #222;
+  min-height: 100vh;
+}
+
+.theme-dark {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.theme-dark .navbar,
+.theme-dark .footer,
+.theme-dark .card {
+  background: #1f1f1f;
+  color: white;
+}
+
+.theme-dark .nav-links a {
+  color: white;
+}
+
+.theme-dark .nav-links .active {
+  color: yellow;
+}
+
+.theme-ocean {
+  background: #dff6ff;
+  color: #03396c;
+  min-height: 100vh;
+}
+
+.theme-ocean .navbar,
+.theme-ocean .footer,
+.theme-ocean .card {
+  background: #66bfbf;
+  color: white;
+}
+
+.theme-ocean .nav-links a {
+  color: white;
+}
+
+.theme-ocean .nav-links .active {
+  color: yellow;
+}

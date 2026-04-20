@@ -1,3 +1,11 @@
+# Finals_A1
+
+This is my Finals_A1 React project:
+- Multi-page website
+- React Router
+- Navbar with active links
+- 404 page
+- Modular components
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
